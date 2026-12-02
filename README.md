@@ -8,8 +8,8 @@ It supports text and numeric decisions. The numeric engine is a Python standard-
 
 ## Get started
 
-1. Download the repository ZIP from GitHub's **Code  Download ZIP** menu.
-2. In ChatGPT, use **Plugins  Skills  Add  Upload from your computer** when skill upload is available to your account. Package the `skills/ga-team-chat` folder as a ZIP if the upload flow requests a skill archive. ChatGPT scans uploaded skills before use. [OpenAI's skill instructions](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) describe current availability.
+1. Download the repository ZIP from GitHub's **Code → Download ZIP** menu.
+2. In ChatGPT, use **Plugins → Skills → Add → Upload from your computer** when skill upload is available to your account. Package the `skills/ga-team-chat` folder as a ZIP if the upload flow requests a skill archive. ChatGPT scans uploaded skills before use. [OpenAI's skill instructions](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) describe current availability.
 3. In a local Codex setup that supports skills, place the `skills/ga-team-chat` folder in your configured skills directory. Keep the references and script alongside `SKILL.md`.
 4. Start with "Use GA Team for [your decision]". It will ask for missing inputs before running a comparison.
 
@@ -17,7 +17,7 @@ This download is a portable copy of the skill and plugin files. It is **not** a 
 
 ## What happens
 
-Open questions  guided choices  an optimization plan for approval  competing candidates  common scoring and constraint checks  improvement within the agreed limit  a validated recommendation and trade-offs.
+Open questions → guided choices → an optimization plan for approval → competing candidates → common scoring and constraint checks → improvement within the agreed limit → a validated recommendation and trade-offs.
 
 The seven review roles are perspectives in one assistant workflow, not seven separate models or a claim of independent human review. Numeric runs use the bundled engine when available; qualitative scoring remains a structured judgment.
 
