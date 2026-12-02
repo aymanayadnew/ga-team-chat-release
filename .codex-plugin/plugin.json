@@ -1,0 +1,26 @@
+{
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "defaultPrompt": "Use GA Team to evolve several competing solutions for my task and converge on the strongest one.",
+    "developerName": "Ayman Ayad",
+    "displayName": "GA Team Chat",
+    "longDescription": "Starts with open and multiple-choice questions, turns the answers into an approved optimization plan, then evolves and checks competing drafts, decisions, or numeric solutions.",
+    "shortDescription": "Evolve and rank solutions"
+  },
+  "name": "ga-team-chat",
+  "version": "0.2.1",
+  "description": "Define a real-world problem with guided questions, then evolve and validate competing solutions.",
+  "author": {
+    "name": "Ayman Ayad",
+    "url": "https://www.aymanayad.com/"
+  },
+  "keywords": [
+    "genetic algorithm",
+    "optimization",
+    "decision support",
+    "drafting"
+  ],
+  "skills": "./skills"
+}
+

@@ -1,0 +1,16 @@
+{
+  "_about": "Example input for `ga_engine.py select`: 6 speech drafts scored by a 3-persona Monte Carlo panel on 3 criteria; 2 constraints (K1 word-count band, K2 mandatory key message). Violations are normalised 0..1, 0 = satisfied.",
+  "sense": "maximize",
+  "weights": {"C1_resonance": 0.4, "C2_clarity": 0.35, "C3_credibility": 0.25},
+  "candidates": [
+    {"id": "g0-c1", "scores": {"C1_resonance": [7, 8, 6], "C2_clarity": [8, 8, 7], "C3_credibility": [6, 7, 7]}, "violations": [0, 0]},
+    {"id": "g0-c2", "scores": {"C1_resonance": [9, 9, 4], "C2_clarity": [6, 7, 5], "C3_credibility": [5, 6, 4]}, "violations": [0.2, 0]},
+    {"id": "g0-c3", "scores": {"C1_resonance": [6, 6, 6], "C2_clarity": [7, 7, 8], "C3_credibility": [8, 8, 8]}, "violations": [0, 0]},
+    {"id": "g0-c4", "scores": {"C1_resonance": [8, 7, 8], "C2_clarity": [5, 6, 6], "C3_credibility": [7, 6, 7]}, "violations": [0, 1]},
+    {"id": "g0-c5", "scores": {"C1_resonance": [5, 6, 5], "C2_clarity": [8, 9, 8], "C3_credibility": [6, 6, 7]}, "violations": [0, 0]},
+    {"id": "g0-c6", "scores": {"C1_resonance": [7, 7, 7], "C2_clarity": [7, 6, 7], "C3_credibility": [7, 7, 6]}, "violations": [0.5, 0]}
+  ],
+  "settings": {"penalty": "ayad", "scaling": "rank", "selection": "tournament", "tournament_size": 2,
+               "elite": 1, "mc_lambda": 0.5, "generation": 0, "seed": 1}
+}
+
